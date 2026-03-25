@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BankLab8", "BankLab8\BankLab8.csproj", "{0271A551-2022-42EE-8C89-03E44A72D0FC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0271A551-2022-42EE-8C89-03E44A72D0FC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0271A551-2022-42EE-8C89-03E44A72D0FC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0271A551-2022-42EE-8C89-03E44A72D0FC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0271A551-2022-42EE-8C89-03E44A72D0FC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F68BC01B-2CE3-4ACE-93CD-BC624AAD3B36}
+	EndGlobalSection
+EndGlobal
